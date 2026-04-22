@@ -1,0 +1,2 @@
+//elif not space and if not in word inword = TRUE
+a

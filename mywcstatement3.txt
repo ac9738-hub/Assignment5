@@ -1,0 +1,2 @@
+// if ispace and inword inword is False and count ++
+ss 

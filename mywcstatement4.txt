@@ -1,0 +1,3 @@
+// check if linecount increment works and if trailing word increment works
+sss
+sss
